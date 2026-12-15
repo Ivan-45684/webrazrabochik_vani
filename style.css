@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #ffff00;
+    color: black;
+    padding: 20px;
+    /*внутренний отступ*/
+    border: solid 3px #015ef3;
+}
+
+.darktheme header {
+    background-color: black;
+    color: #ffffff;
+}
+
+body {
+    background-color: #f4f4f4;
+    font-family: sans-serif;
+    color: black;
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 14px;
+    margin: 12px;
+    color: #0a0a0a;
+    background-color: #eb35ff;
+    border-radius: 5px;
+    /* этот вариант мне больше нравится */
+}
+
+nav a:hover {
+    color: #4effff;
+    background-color: #884200;
+}
+
+.list {
+    padding: 10px;
+}
+
+.work {
+    padding: 10px;
+    list-style: none;
+}
+
+#skills,
+#projects {
+    background-color: #96ff5d;
+    color: #634010;
+    padding: 10px;
+    border: 2px solid blue;
+    flex: 1 1 300px;
+}
+
+
+.expertise {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.darktheme #skills,
+.darktheme #projects {
+    background-color: black;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    nav {
+        gap: 8px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    body {
+        padding: 12px;
+    }
+}
+
+#changetext {
+    margin-top: 36px;
+}
+
+#newfon {
+    margin-bottom: 23px;
+}
+
+.darktheme {
+    background-color: #0a0a0a;
+    color: #ffffff;
+}
+
+
+.darktheme .list a {
+    color: #ffffff;
+}
