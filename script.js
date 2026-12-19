@@ -11,9 +11,9 @@ button.addEventListener("click", function () {
     }
 });
 
-const anotherFon = localStorage.getItem("thema");
+const savedTheme = localStorage.getItem("thema");
 
-if (anotherFon === "dark") {
+if (savedTheme === "dark") {
     document.body.classList.add("darktheme");
 }
 
