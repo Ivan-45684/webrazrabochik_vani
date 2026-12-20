@@ -11,7 +11,7 @@ button.addEventListener("click", function () {
     }
 });
 
-const savedTheme = localStorage.getItem("thema");
+const savedTheme = localStorage.getItem("FonStranica");
 
 if (savedTheme === "dark") {
     document.body.classList.add("darktheme");
@@ -20,5 +20,5 @@ if (savedTheme === "dark") {
 themeButton.addEventListener("click", function() {
     document.body.classList.toggle("darktheme");
     const atNight = document.body.classList.contains("darktheme"); 
-    localStorage.setItem("thema", atNight ? "dark" : "light");
+    localStorage.setItem("FonStranica", atNight ? "dark" : "light");
 });
