@@ -4,10 +4,10 @@ const themeButton = document.querySelector("#newfon");
 
 button.addEventListener("click", function () {
 
-    if (subtitle.textContent === "Начинающий Frontend-разработчик") {
+    if (subtitle.textContent === "Junior Frontend-разработчик") {
         subtitle.textContent = "Я Backend-разработчик";
     } else {
-        subtitle.textContent = "Начинающий Frontend-разработчик";
+        subtitle.textContent = "Junior Frontend-разработчик";
     }
 });
 
