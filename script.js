@@ -22,3 +22,6 @@ themeButton.addEventListener("click", function() {
     const atNight = document.body.classList.contains("darktheme"); 
     localStorage.setItem("FonStranica", atNight ? "dark" : "light");
 });
+
+
+const opisanProect = []
