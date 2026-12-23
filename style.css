@@ -52,7 +52,7 @@ nav a:hover {
 
 .work {
     padding: 10px;
-    list-style: none;
+    /* list-style: none; */
 }
 
 #skills,
@@ -114,3 +114,8 @@ nav a:hover {
 .darktheme .list a {
     color: #ffffff;
 }
+
+/* отступы между строками в блоках ul */
+/* li {
+   padding-top: 18px; 
+} */

@@ -28,17 +28,16 @@ themeButton.addEventListener("click", function () {
 const works = document.querySelector(".work");
 
 const proektus = [
-    { name: "To-Do List", description: "менеджер задач" },
-    { name: "Калькулятор", description: "Логика на JS, обработка событий" }
+    { name: "To-Do List", description: "Менеджер задач" },
+    { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий" },
+    { name: "Expense Tracker", description: "Приложение для учёта личных расходов."}
 ];
 
-let i = 0;
 
-for (const plans of proektus) {
-    
+for (const proekt of proektus) {
     const note = document.createElement("li");
     const title = document.createElement("strong");
-    title.textContent = plans.name;
-    note.append(title, `: ${plans.description}`);
+    title.textContent = proekt.name;
+    note.append(title, `: ${proekt.description}`);
     works.append(note);
 }
