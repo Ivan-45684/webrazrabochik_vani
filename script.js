@@ -32,7 +32,6 @@ const proektus = [
     { name: "Калькулятор", description: "Логика на JS, обработка событий" }
 ];
 
-let i = 0;
 
 for (const plans of proektus) {
     
