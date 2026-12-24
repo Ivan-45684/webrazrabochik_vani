@@ -45,11 +45,8 @@ if (proektus.length === 0) {
 for (const proekt of proektus) {
     const note = document.createElement("li");
     const title = document.createElement("strong");
-    const adress = document.createElement("a");
 
     title.textContent = proekt.name;
-    adress.textContent = proekt.repository;
-    note.append(title, `: ${proekt.description}____`, adress );
+    note.append(title, `: ${proekt.description} `);
     works.append(note);
-
 }
