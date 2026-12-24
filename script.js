@@ -30,9 +30,9 @@ const works = document.querySelector(".work");
 
 
 const proektus = [
-    // { name: "To-Do List", description: "Менеджер задач", repository: "https://github.com/Ivan-45684/webrazrabochik_vani" },
-    // { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий", repository: "https://github.com/Ivan-45684/webrazrabochik_vani"},
-    // { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", repository: "https://github.com/Ivan-45684/webrazrabochik_vani"}
+    { name: "To-Do List", description: "Менеджер задач", reference: "Ссылка 1", url: "https://webaim.org/resources/contrastchecker/" },
+    { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий", reference: "Ссылка 2", url: "https://developer.mozilla.org/ru/"},
+    { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", reference: "Ссылка 3", url: "https://www.figma.com/"}
 ];
 
 if (proektus.length === 0) {
@@ -45,11 +45,12 @@ if (proektus.length === 0) {
 for (const proekt of proektus) {
     const note = document.createElement("li");
     const title = document.createElement("strong");
-    const adress = document.createElement("a");
+    const link = document.createElement("a");
 
     title.textContent = proekt.name;
-    adress.textContent = proekt.repository;
-    note.append(title, `: ${proekt.description}____`, adress );
-    works.append(note);
+    link.textContent = proekt.reference;
+    link.href = proekt.url;
+    note.append(title, `: ${proekt.description} - `, link);
 
+    works.append(note);
 }
