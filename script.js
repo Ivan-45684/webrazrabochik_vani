@@ -27,11 +27,17 @@ themeButton.addEventListener("click", function () {
 
 const works = document.querySelector(".work");
 
+
+
 const proektus = [
     { name: "To-Do List", description: "Менеджер задач" },
     { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий" },
     { name: "Expense Tracker", description: "Приложение для учёта личных расходов."}
 ];
+
+if (proektus.length === 0) {
+    works.append("Проектов пока нет");
+}
 
 
 for (const proekt of proektus) {
