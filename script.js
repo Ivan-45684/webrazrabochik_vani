@@ -30,20 +30,26 @@ const works = document.querySelector(".work");
 
 
 const proektus = [
-    { name: "To-Do List", description: "Менеджер задач" },
-    { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий" },
-    { name: "Expense Tracker", description: "Приложение для учёта личных расходов."}
+    // { name: "To-Do List", description: "Менеджер задач", repository: "https://github.com/Ivan-45684/webrazrabochik_vani" },
+    // { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий", repository: "https://github.com/Ivan-45684/webrazrabochik_vani"},
+    // { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", repository: "https://github.com/Ivan-45684/webrazrabochik_vani"}
 ];
 
 if (proektus.length === 0) {
-    works.append("Проектов пока нет");
+    const poka = document.createElement("li");
+    poka.textContent = "Проекты пока отсутствуют";
+    works.append(poka);
 }
 
 
 for (const proekt of proektus) {
     const note = document.createElement("li");
     const title = document.createElement("strong");
+    const adress = document.createElement("a");
+
     title.textContent = proekt.name;
-    note.append(title, `: ${proekt.description}`);
+    adress.textContent = proekt.repository;
+    note.append(title, `: ${proekt.description}____`, adress );
     works.append(note);
+
 }
