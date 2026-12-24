@@ -30,9 +30,9 @@ const works = document.querySelector(".work");
 
 
 const proektus = [
-    // { name: "To-Do List", description: "Менеджер задач", repository: "https://github.com/Ivan-45684/webrazrabochik_vani" },
-    // { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий", repository: "https://github.com/Ivan-45684/webrazrabochik_vani"},
-    // { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", repository: "https://github.com/Ivan-45684/webrazrabochik_vani"}
+    { name: "To-Do List", description: "Менеджер задач", repository: "https://github.com/Ivan-45684/webrazrabochik_vani" },
+    { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий", repository: "https://github.com/Ivan-45684/webrazrabochik_vani"},
+    { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", repository: "https://github.com/Ivan-45684/webrazrabochik_vani"}
 ];
 
 if (proektus.length === 0) {
