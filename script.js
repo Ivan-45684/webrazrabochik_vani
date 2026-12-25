@@ -32,10 +32,7 @@ const works = document.querySelector(".work");
 const proektus = [
     { name: "To-Do List", description: "Менеджер задач", reference: "Ссылка 1", url: "https://webaim.org/resources/contrastchecker/" },
     { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий", reference: "Ссылка 2", url: "https://developer.mozilla.org/ru/"},
-    { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", reference: "Ссылка 3", url: "https://www.figma.com/"},
-    { name: "To-Do List", description: "Менеджер задач" },
-    { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий"},
-    { name: "Expense Tracker", description: "Приложение для учёта личных расходов."}
+    { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", reference: "Ссылка 3", url: "https://www.figma.com/"}
 ];
 
 if (proektus.length === 0) {
@@ -53,9 +50,10 @@ for (const proekt of proektus) {
     title.textContent = proekt.name;
     link.textContent = proekt.reference;
     link.href = proekt.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
     note.append(title, `: ${proekt.description} - `, link);
 
-    title.textContent = proekt.name;
-    note.append(title, `: ${proekt.description} `);
     works.append(note);
 }
