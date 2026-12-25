@@ -24,15 +24,12 @@ themeButton.addEventListener("click", function () {
     localStorage.setItem("FonStranica", atNight ? "dark" : "light");
 });
 
-
 const works = document.querySelector(".work");
 
-
-
 const proektus = [
-    { name: "To-Do List", description: "Менеджер задач", reference: "Проект №1", url: "https://webaim.org/resources/contrastchecker/" },
-    { name: "Калькулятор", description: "Обработка событий", reference: "Проект №2", },
-    { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", reference: "Проект №3", url: "https://www.figma.com/"}
+    { name: "To-Do List", description: "Менеджер задач", reference: "Сайт №1", url: "https://webaim.org/resources/contrastchecker/" },
+    { name: "Калькулятор", description: "Обработка событий", reference: "Сайт №2" },
+    { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", reference: "Сайт №3", url: "https://www.figma.com/"}
 ];
 
 if (proektus.length === 0) {
@@ -41,22 +38,28 @@ if (proektus.length === 0) {
     works.append(poka);
 }
 
-
 for (const proekt of proektus) {
+    
     const note = document.createElement("li");
     const title = document.createElement("strong");
 
-    if(proekt.url) {
+    if (proekt.url) {
+        
         const link = document.createElement("a");
 
         title.textContent = proekt.name;
         link.textContent = proekt.reference;
         link.setAttribute("href", proekt.url);
-        // link.href = proekt.url;
-        // link.target = "_blank";
+        link.href = proekt.url;
+        link.target = "_blank";
         link.rel = "noopener noreferrer";
 
         note.append(title, `: ${proekt.description} - `, link);
+
+    } else if (proekt.url === undefined) {
+
+        title.textContent = proekt.name;
+        note.append(title, `: ${proekt.description} `);
 
     }
 
