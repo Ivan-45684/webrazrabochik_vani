@@ -30,9 +30,9 @@ const works = document.querySelector(".work");
 
 
 const proektus = [
-    { name: "To-Do List", description: "Менеджер задач", reference: "Ссылка 1", url: "https://webaim.org/resources/contrastchecker/" },
-    { name: "Калькулятор", description: "<b>Логика на JS</b>, обработка событий", reference: "Ссылка 2", url: "https://developer.mozilla.org/ru/"},
-    { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", reference: "Ссылка 3", url: "https://www.figma.com/"}
+    { name: "To-Do List", description: "Менеджер задач", reference: "Проект №1", url: "https://webaim.org/resources/contrastchecker/" },
+    { name: "Калькулятор", description: "Обработка событий", reference: "Проект №2", },
+    { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", reference: "Проект №3", url: "https://www.figma.com/"}
 ];
 
 if (proektus.length === 0) {
@@ -45,16 +45,20 @@ if (proektus.length === 0) {
 for (const proekt of proektus) {
     const note = document.createElement("li");
     const title = document.createElement("strong");
-    const link = document.createElement("a");
 
-    title.textContent = proekt.name;
-    link.textContent = proekt.reference;
-    link.setAttribute("href", proekt.url);
-    // link.href = proekt.url;
-    // link.target = "_blank";
-    link.rel = "noopener noreferrer";
+    if(proekt.url) {
+        const link = document.createElement("a");
 
-    note.append(title, `: ${proekt.description} - `, link);
+        title.textContent = proekt.name;
+        link.textContent = proekt.reference;
+        link.setAttribute("href", proekt.url);
+        // link.href = proekt.url;
+        // link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        note.append(title, `: ${proekt.description} - `, link);
+
+    }
 
     works.append(note);
 }
