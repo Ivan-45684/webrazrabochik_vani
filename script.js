@@ -49,8 +49,9 @@ for (const proekt of proektus) {
 
     title.textContent = proekt.name;
     link.textContent = proekt.reference;
-    link.href = proekt.url;
-    link.target = "_blank";
+    link.setAttribute("href", proekt.url);
+    // link.href = proekt.url;
+    // link.target = "_blank";
     link.rel = "noopener noreferrer";
 
     note.append(title, `: ${proekt.description} - `, link);
