@@ -24,13 +24,12 @@ themeButton.addEventListener("click", function () {
     localStorage.setItem("FonStranica", atNight ? "dark" : "light");
 });
 
+
 const works = document.querySelector(".work");
 
-const proektus = [
-    { name: "To-Do List", description: "Менеджер задач", reference: "Сайт №1", url: "https://webaim.org/resources/contrastchecker/" },
-    { name: "Калькулятор", description: "Обработка событий", reference: "Сайт №2", url: ""}, 
-    { name: "Expense Tracker", description: "Приложение для учёта личных расходов", reference: "Сайт №3", url: "https://www.figma.com/"}
-];
+const proektus = [];
+
+function renderProjectList(proektus) {
 
 if (proektus.length === 0) {
     const poka = document.createElement("li");
@@ -38,20 +37,23 @@ if (proektus.length === 0) {
     works.append(poka);
 }
 
-for (const proekt of proektus) {
-    
-    const note = document.createElement("li");
-    const title = document.createElement("strong");
-    title.textContent = proekt.name;
-    note.append(title, `: ${proekt.description} `);
-    if (proekt.url) {
-        const link = document.createElement("a");
-        link.textContent = proekt.reference;
-        link.href = proekt.url;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        note.append(link);
+    for (const proekt of proektus) {
+        const note = document.createElement("li");
+        const title = document.createElement("strong");
+        title.textContent = proekt.name;
+        note.append(title, `: ${proekt.description} `);
+        if (proekt.url) {
+            const link = document.createElement("a");
+            link.textContent = proekt.reference;
+            link.href = proekt.url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            note.append(link);
+        }
+      works.append(note);
     }
-
-    works.append(note);
 }
+renderProjectList(
+    [{ name: "To-Do List", description: "Менеджер задач", reference: "Сайт №1", url: "https://webaim.org/resources/contrastchecker/" },
+    { name: "Калькулятор", description: "Обработка событий", reference: "Сайт №2", url: "" },
+    { name: "Expense Tracker", description: "Приложение для учёта личных расходов", reference: "Сайт №3", url: "https://www.figma.com/" }]);
