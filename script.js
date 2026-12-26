@@ -27,17 +27,23 @@ themeButton.addEventListener("click", function () {
 
 const works = document.querySelector(".work");
 
-const proektus = [];
 
-function renderProjectList(proektus) {
 
-if (proektus.length === 0) {
-    const poka = document.createElement("li");
-    poka.textContent = "Проекты пока отсутствуют";
-    works.append(poka);
-}
+const proektus = [
+    { name: "To-Do List", description: "Менеджер задач", reference: "Сайт №1", url: "https://webaim.org/resources/contrastchecker/" },
+    { name: "Калькулятор", description: "Обработка событий", reference: "Сайт №2", url: "" },
+    { name: "Expense Tracker", description: "Приложение для учёта личных расходов", reference: "Сайт №3", url: "https://www.figma.com/" }
+];
 
-    for (const proekt of proektus) {
+function renderProjectList(element) {
+
+    if (element.length === 0) {
+        const poka = document.createElement("li");
+        poka.textContent = "Проекты пока отсутствуют";
+        works.append(poka);
+    }
+
+    for (const proekt of element) {
         const note = document.createElement("li");
         const title = document.createElement("strong");
         title.textContent = proekt.name;
@@ -50,10 +56,7 @@ if (proektus.length === 0) {
             link.rel = "noopener noreferrer";
             note.append(link);
         }
-      works.append(note);
+        works.append(note);
     }
 }
-renderProjectList(
-    [{ name: "To-Do List", description: "Менеджер задач", reference: "Сайт №1", url: "https://webaim.org/resources/contrastchecker/" },
-    { name: "Калькулятор", description: "Обработка событий", reference: "Сайт №2", url: "" },
-    { name: "Expense Tracker", description: "Приложение для учёта личных расходов", reference: "Сайт №3", url: "https://www.figma.com/" }]);
+renderProjectList(proektus);
