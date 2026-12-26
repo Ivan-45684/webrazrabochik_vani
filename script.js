@@ -28,8 +28,8 @@ const works = document.querySelector(".work");
 
 const proektus = [
     { name: "To-Do List", description: "Менеджер задач", reference: "Сайт №1", url: "https://webaim.org/resources/contrastchecker/" },
-    { name: "Калькулятор", description: "Обработка событий", reference: "Сайт №2" },
-    { name: "Expense Tracker", description: "Приложение для учёта личных расходов.", reference: "Сайт №3", url: "https://www.figma.com/"}
+    { name: "Калькулятор", description: "Обработка событий", reference: "Сайт №2", url: ""}, 
+    { name: "Expense Tracker", description: "Приложение для учёта личных расходов", reference: "Сайт №3", url: "https://www.figma.com/"}
 ];
 
 if (proektus.length === 0) {
@@ -42,25 +42,15 @@ for (const proekt of proektus) {
     
     const note = document.createElement("li");
     const title = document.createElement("strong");
-
+    title.textContent = proekt.name;
+    note.append(title, `: ${proekt.description} `);
     if (proekt.url) {
-        
         const link = document.createElement("a");
-
-        title.textContent = proekt.name;
         link.textContent = proekt.reference;
-        link.setAttribute("href", proekt.url);
         link.href = proekt.url;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
-
-        note.append(title, `: ${proekt.description} - `, link);
-
-    } else if (proekt.url === undefined) {
-
-        title.textContent = proekt.name;
-        note.append(title, `: ${proekt.description} `);
-
+        note.append(link);
     }
 
     works.append(note);
