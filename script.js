@@ -29,21 +29,21 @@ const works = document.querySelector(".work");
 
 
 
-const proektus = [
+const projectData = [
     { name: "To-Do List", description: "Менеджер задач", reference: "Сайт №1", url: "https://webaim.org/resources/contrastchecker/" },
     { name: "Калькулятор", description: "Обработка событий", reference: "Сайт №2", url: "" },
     { name: "Expense Tracker", description: "Приложение для учёта личных расходов", reference: "Сайт №3", url: "https://www.figma.com/" }
 ];
 
-function renderProjectList(element) {
+function renderProjectList(projects) {
 
-    if (element.length === 0) {
+    if (projects.length === 0) {
         const poka = document.createElement("li");
         poka.textContent = "Проекты пока отсутствуют";
         works.append(poka);
     }
 
-    for (const proekt of element) {
+    for (const proekt of projects) {
         const note = document.createElement("li");
         const title = document.createElement("strong");
         title.textContent = proekt.name;
@@ -59,4 +59,4 @@ function renderProjectList(element) {
         works.append(note);
     }
 }
-renderProjectList(proektus);
+renderProjectList(projectData);
