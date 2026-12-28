@@ -2,6 +2,10 @@
     box-sizing: border-box;
 }
 
+a {
+    color: #0084ff;
+}
+
 header {
     background-color: #ffff00;
     color: black;
@@ -51,8 +55,11 @@ nav a:hover {
 }
 
 .work {
-    padding: 10px;
-    /* list-style: none; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 22px;
+    list-style: none;
 }
 
 #skills,
@@ -60,7 +67,7 @@ nav a:hover {
     background-color: #96ff5d;
     color: #634010;
     padding: 10px;
-    border: 2px solid blue;
+    border: 2px solid #0000ff;
     flex: 1 1 300px;
 }
 
@@ -73,7 +80,7 @@ nav a:hover {
 
 .darktheme #skills,
 .darktheme #projects {
-    background-color: black;
+    background-color: #000000;
     color: #ffffff;
 }
 
@@ -115,7 +122,10 @@ nav a:hover {
     color: #ffffff;
 }
 
-/* отступы между строками "li" в блоках "ul" */
-/* li {
-   padding-top: 18px; 
-} */
+
+.formsCard {
+     flex:1 0 220px;
+     border: 2px solid rgb(177, 81, 25);
+     padding: 16px;
+     border-radius: 9px;
+}
