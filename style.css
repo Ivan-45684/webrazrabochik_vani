@@ -3,7 +3,7 @@
 }
 
 a {
-    color: #0084ff;
+    color: #0066ff;
 }
 
 header {
@@ -11,7 +11,7 @@ header {
     color: black;
     padding: 20px;
     /*внутренний отступ*/
-    border: solid 3px #015ef3;
+    border: solid 3px #0059e7;
 }
 
 .darktheme header {
@@ -65,7 +65,7 @@ nav a:hover {
 #skills,
 #projects {
     background-color: #96ff5d;
-    color: #634010;
+    color: #050505;
     padding: 10px;
     border: 2px solid #0000ff;
     flex: 1 1 300px;
@@ -124,8 +124,11 @@ nav a:hover {
 
 
 .formsCard {
-     flex:1 0 220px;
-     border: 2px solid rgb(177, 81, 25);
-     padding: 16px;
-     border-radius: 9px;
+    flex: 0 0 178px;
+    max-width: 300px;
+    border: 3px solid rgb(65, 25, 177);
+    padding: 16px;
+    border-radius: 9px;
+    background-color: #ffb272;
+    color: #070707
 }
