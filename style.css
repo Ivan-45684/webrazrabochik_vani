@@ -125,10 +125,18 @@ nav a:hover {
 
 .formsCard {
     flex: 0 0 178px;
-    max-width: 300px;
     border: 3px solid #155fff;
     padding: 16px;
     border-radius: 9px;
     background-color: #ff9b19;
     color: #070707
+}
+
+.darktheme .formsCard {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.darktheme .formsCard a {
+    color: #ffffff;
 }
